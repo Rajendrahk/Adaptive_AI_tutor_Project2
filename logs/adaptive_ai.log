@@ -1,0 +1,107 @@
+2026-06-30 21:10:51,137 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 21:10:51,137 | INFO | Tutor Agent completed successfully
+2026-06-30 21:13:10,550 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 21:13:10,550 | INFO | Tutor Agent completed successfully
+2026-06-30 21:14:19,314 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 21:14:19,316 | INFO | Tutor Agent completed successfully
+2026-06-30 21:24:31,524 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 21:24:31,547 | INFO | Tutor Agent completed successfully
+2026-06-30 21:27:27,919 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 21:27:27,919 | INFO | Tutor Agent completed successfully
+2026-06-30 21:42:17,697 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 21:42:17,697 | INFO | Tutor Agent completed successfully
+2026-06-30 21:44:37,331 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 21:44:37,331 | INFO | Tutor Agent completed successfully
+2026-06-30 21:57:35,016 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 21:57:35,016 | INFO | Tutor Agent completed successfully
+2026-06-30 22:07:34,250 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 22:07:34,250 | INFO | Planner Agent completed successfully
+2026-06-30 22:09:36,815 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 22:09:36,815 | INFO | Quiz Agent completed successfully
+2026-06-30 22:11:16,891 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 22:11:16,891 | INFO | Quiz Agent completed successfully
+2026-06-30 22:46:09,305 | ERROR | Quiz Agent Error
+Traceback (most recent call last):
+  File "C:\Users\sunil\Desktop\Study material\agents\quiz.py", line 28, in quiz_agent
+    prompt = QUIZ_PROMPT.format(
+KeyError: '\n    "questions"'
+2026-06-30 22:47:36,808 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 22:47:36,808 | INFO | Tutor Agent completed successfully
+2026-06-30 22:50:30,538 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 22:50:30,538 | INFO | Planner Agent completed successfully
+2026-06-30 23:04:59,251 | ERROR | Quiz Agent Error
+Traceback (most recent call last):
+  File "C:\Users\sunil\Desktop\Study material\agents\quiz.py", line 28, in quiz_agent
+    prompt = QUIZ_PROMPT.format(
+KeyError: '\n    "questions"'
+2026-06-30 23:07:33,489 | ERROR | Quiz Agent Error
+Traceback (most recent call last):
+  File "C:\Users\sunil\Desktop\Study material\agents\quiz.py", line 28, in quiz_agent
+    prompt = QUIZ_PROMPT.format(
+KeyError: '\n    "questions"'
+2026-06-30 23:08:05,468 | ERROR | Quiz Agent Error
+Traceback (most recent call last):
+  File "C:\Users\sunil\Desktop\Study material\agents\quiz.py", line 28, in quiz_agent
+    prompt = QUIZ_PROMPT.format(
+KeyError: '\n    "questions"'
+2026-06-30 23:11:46,746 | ERROR | Quiz Agent Error
+Traceback (most recent call last):
+  File "C:\Users\sunil\Desktop\Study material\agents\quiz.py", line 28, in quiz_agent
+    prompt = QUIZ_PROMPT.format(
+KeyError: '\n    "questions"'
+2026-06-30 23:11:56,147 | ERROR | Quiz Agent Error
+Traceback (most recent call last):
+  File "C:\Users\sunil\Desktop\Study material\agents\quiz.py", line 28, in quiz_agent
+    prompt = QUIZ_PROMPT.format(
+KeyError: '\n    "questions"'
+2026-06-30 23:17:37,593 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 23:17:37,595 | INFO | Quiz Agent completed successfully
+2026-06-30 23:19:18,812 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 23:19:18,813 | INFO | Quiz Agent completed successfully
+2026-06-30 23:20:46,271 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 23:20:46,271 | INFO | Tutor Agent completed successfully
+2026-06-30 23:25:01,967 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-30 23:25:01,967 | INFO | Quiz Agent completed successfully
+2026-07-01 19:42:16,552 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 19:42:16,676 | INFO | Tutor Agent completed successfully
+2026-07-01 19:45:56,506 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 19:45:58,322 | INFO | Quiz Agent completed successfully
+2026-07-01 19:51:13,799 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 19:51:14,118 | INFO | Planner Agent completed successfully
+2026-07-01 19:54:04,918 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 19:54:05,019 | INFO | Quiz Agent completed successfully
+2026-07-01 20:03:35,680 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 20:03:35,948 | INFO | Planner Agent completed successfully
+2026-07-01 20:22:06,960 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 20:22:07,113 | INFO | Quiz Agent completed successfully
+2026-07-01 20:29:13,497 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 20:29:13,507 | INFO | Quiz Agent completed successfully
+2026-07-01 20:31:38,416 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 20:31:38,424 | INFO | Quiz Agent completed successfully
+2026-07-01 21:55:31,988 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 21:55:32,108 | ERROR | Quiz Agent Error
+Traceback (most recent call last):
+  File "D:\mirco_degree\langraph\study_material\agents\quiz.py", line 55, in quiz_agent
+    quiz_json = json.loads(quiz_text)
+  File "C:\Users\dell\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\dell\AppData\Local\Programs\Python\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\AppData\Local\Programs\Python\Python313\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 53 column 6 (char 1781)
+2026-07-01 21:58:11,897 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 21:58:11,903 | INFO | Quiz Agent completed successfully
+2026-07-01 23:03:49,787 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 23:03:53,668 | INFO | Quiz Agent completed successfully
+2026-07-01 23:05:41,064 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 23:05:41,175 | INFO | Quiz Agent completed successfully
+2026-07-01 23:08:07,942 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 23:08:08,014 | INFO | Quiz Agent completed successfully
+2026-07-01 23:10:20,868 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 23:10:20,887 | INFO | Quiz Agent completed successfully
+2026-07-01 23:22:37,481 | INFO | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-01 23:22:37,597 | INFO | Tutor Agent completed successfully

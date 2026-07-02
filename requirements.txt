@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+langgraph
+langgraph-checkpoint
+ollama
+pydantic
+sqlalchemy
+python-dotenv
+requests
